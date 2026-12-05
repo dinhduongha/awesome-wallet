@@ -364,6 +364,8 @@
 
 - [Kryptik Wallet](https://github.com/KryptikApp/kryptikwebapp) ![stars](https://img.shields.io/github/stars/KryptikApp/kryptikwebapp?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/KryptikApp/kryptikwebapp?style=flat-square) - Kryptik provides a single interface for your most important online interactions. Swap, send, and save across 10+ blockchains with the Kryptik web wallet.
 
+- [Fluid](https://github.com/Townsvilledh/fluid-wallet) ![stars](https://img.shields.io/github/stars/Townsvilledh/fluid-wallet?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/Townsvilledh/fluid-wallet?style=flat-square) - Fluid is a free, open-source, non-custodial multi-chain web wallet with one seed phrase for every blockchain.
+
 ## Android
 
 - [Unstoppable Wallet](https://github.com/horizontalsystems/unstoppable-wallet-android) ![stars](https://img.shields.io/github/stars/horizontalsystems/unstoppable-wallet-android?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/horizontalsystems/unstoppable-wallet-android?style=flat-square) - A powerful non-custodial multi-wallet for Bitcoin, Ethereum, Binance Smart Chain, Avalanche, Solana and other blockchains.
