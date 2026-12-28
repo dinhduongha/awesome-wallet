@@ -379,6 +379,7 @@
 - [Incognito Wallet](https://github.com/incognitochain/incognito-wallet) ![stars](https://img.shields.io/github/stars/incognitochain/incognito-wallet?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/incognitochain/incognito-wallet?style=flat-square) - Incognito wallet client for Mobile App to stake, monitor a node, create private transactions, etc .
 
 - [RockWallet](https://github.com/rockwalletcode/oss-wallet-android) ![stars](https://img.shields.io/github/stars/rockwalletcode/oss-wallet-android?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/rockwalletcode/oss-wallet-android?style=flat-square)
+- [Flick Wallet](https://github.com/xianwen/flickwallet) ![stars](https://img.shields.io/github/stars/xianwen/flickwallet?style=flat-square) ![last commit](https://img.shields.io/github/last-commit/xianwen/flickwallet?style=flat-square) - Self-custody Android wallet for Bitcoin, Ethereum, TRON and Solana.
 
 ## iOS
 
